@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Revontuli Escape — Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Siirry sisältöön</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">R</div>
+          <div>
+            <h1>Revontuli Escape</h1>
+            <p class="tag">Pakohuoneet & seikkailut</p>
+          </div>
+        </div>
+
+        <nav class="site-nav" role="navigation" aria-label="Päänavigaatio">
+          <ul>
+            <li><a href="#home">Etusivu</a></li>
+            <li><a href="#rooms">Huoneet</a></li>
+            <li><a href="#pricing">Hinnasto</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Yhteystiedot</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="hero-bg">
+      <div class="hero-bg-image">
+        <img src="images/Screenshot 2025-10-02 at 16.14.38.png" />
+      </div>
+    </div>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Uusi kausi 2025</p>
+            <h2>Astu arvoitukseen. Ratkaise yhdessä.</h2>
+            <p class="lead">
+              Kokoa tiimi, valitse huone ja koe pulmien voima tiimityötä,
+              jännitystä ja oivalluksia 60 minuutissa.
+            </p>
+            <label for="modal-toggle" class="cta primary">Varaa nyt</label>
+            <a href="#rooms" class="cta ghost">Tutustu huoneisiin</a>
+          </div>
+
+          <aside class="hero-panel" aria-hidden="true">
+            <h3>Päivän huone</h3>
+            <div class="spot">
+              <div class="thumb" role="img" aria-label="Arktinen Arkisto"></div>
+              <div>
+                <strong>Arktinen Arkisto</strong>
+                <div class="meta">2-6 pelaajaa • 60 min</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="rooms" class="section">
+        <div class="container">
+          <h2 class="section-title">Huoneet</h2>
+          <div class="rooms-grid">
+            <article class="room-card">
+              <span class="badge">Uusi</span>
+              <h3>Arktinen Arkisto</h3>
+              <p>
+                Tutkijan arkistot ovat kadonneet ratkaise koodit ja pelasta
+                havaintotiedosto ennen kuin aika loppuu.
+              </p>
+              <div class="card-footer">
+                <span class="difficulty">Vaikeus 4/5</span>
+                <label for="modal-toggle" class="btn-small">Varaa</label>
+              </div>
+            </article>
+
+            <article class="room-card">
+              <h3>Tähtilaivan Komento</h3>
+              <p>
+                Scifi seikkailu, jossa kontrollijärjestelmä on kaapattu. Tiimi
+                tarvitsee johtajuutta ja logiikkaa.
+              </p>
+              <div class="card-footer">
+                <span class="difficulty">Vaikeus 3/5</span>
+                <label for="modal-toggle" class="btn-small">Varaa</label>
+              </div>
+            </article>
+
+            <article class="room-card">
+              <h3>Korpin Talon Arvoitus</h3>
+              <p>
+                Synkkä talo ja menneisyyden jäljet pelottava kokemus kokeneille
+                etsijöille.
+              </p>
+              <div class="card-footer">
+                <span class="difficulty">Vaikeus 5/5</span>
+                <label for="modal-toggle" class="btn-small">Varaa</label>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="pricing" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Hinnasto</h2>
+          <div class="pricing-grid">
+            <div class="price-card">
+              <h4>Perus</h4>
+              <div class="price">45 € / pelaaja</div>
+              <p>2-4 pelaajaa</p>
+            </div>
+            <div class="price-card">
+              <h4>Ryhmät</h4>
+              <div class="price">40 € / pelaaja</div>
+              <p>Yli 6 pelaajaa kysy tarjous</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2 class="section-title">Usein kysytyt</h2>
+
+          <details>
+            <summary>Kuinka varaan huoneen?</summary>
+            <p>
+              Valitse huone ja paina &quot;Varaa&quot; aukeaa varauslomake.
+              Täytä tiedot ja Vahvista ja saat varausvahvistuksen sähköpostiisi.
+            </p>
+          </details>
+
+          <details>
+            <summary>Voinko peruuttaa varauksen?</summary>
+            <p>
+              Peruutusehdot ilmoitetaan varausvahvistuksessa. Ota yhteyttä
+              asiakaspalveluun tarvittaessa.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Yhteystiedot</h2>
+          <p>
+            Lapinlahdenkatu 2, Helsinki • info@revontuliescape.fi • +358 40
+            9084606
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2025 Revontuli Escape Prototype</p>
+      </div>
+    </footer>
+    <input
+      type="checkbox"
+      id="modal-toggle"
+      class="modal-toggle"
+      aria-hidden="true"
+    />
+
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-sheet">
+        <h3 id="modal-title">Varaa huone</h3>
+        <form class="booking-form">
+          <label for="b-name">Nimi</label>
+          <input id="b-name" name="name" type="text" required />
+
+          <label for="b-date">Päivämäärä</label>
+          <input id="b-date" name="date" type="date" required />
+
+          <label for="b-players">Pelaajia</label>
+          <select id="b-players" name="players">
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+          </select>
+
+          <div class="modal-actions">
+            <button class="btn primary" type="submit">Vahvista</button>
+            <label for="modal-toggle" class="btn ghost">Peruuta</label>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
